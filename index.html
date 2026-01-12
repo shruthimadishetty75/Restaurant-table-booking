@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Table Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍽️ Restaurant Table Booking </h1>
+    <p>Reserve your table easily and avoid waiting⏱️.</p>
+
+    <hr>
+
+    <form id="bookingForm">
+        <!-- Customer Name -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <!-- Number of Guests -->
+        <label for="guests">Number of Guests:</label><br>
+        <select id="guests" name="guests" required>
+            <option value="">-- Select Guests --</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+        </select><br><br>
+
+        <!-- Booking Date -->
+        <label for="date">Booking Date:</label><br>
+        <input type="date" id="date" name="date" required><br><br>
+
+        <!-- Time Slot -->
+        <label for="time">Time Slot:</label><br>
+        <select id="time" name="time" required>
+            <option value="">-- Select Time --</option>
+            <option value="7-8 PM">7:00 PM – 8:00 PM</option>
+            <option value="8-9 PM">8:00 PM – 9:00 PM</option>
+            <option value="9-10 PM">9:00 PM – 10:00 PM</option>
+        </select><br><br>
+
+        <button type="submit">Book Table</button>
+    </form>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

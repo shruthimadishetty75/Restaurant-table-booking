@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Confirmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>✅ Booking Confirmed</h1>
+    <p>Your table has been successfully reserved.</p>
+
+    <hr>
+
+    <div id="confirmationBox" style="width:400px;margin:30px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.15);">
+        <p><strong>Booking ID:</strong> <span id="bid"></span></p>
+        <p><strong>Name:</strong> <span id="bname"></span></p>
+        <p><strong>Phone:</strong> <span id="bphone"></span></p>
+        <p><strong>Guests:</strong> <span id="bguests"></span></p>
+        <p><strong>Date:</strong> <span id="bdate"></span></p>
+        <p><strong>Time:</strong> <span id="btime"></span></p>
+        <p><strong>Table Type:</strong> <span id="btable"></span></p>
+        <br>
+        <button onclick="goBack()">Book Another Table</button>
+    </div>
+
+    <script>
+        const booking = JSON.parse(localStorage.getItem("currentBooking"));
+
+        if (!booking) {
+            alert("No booking found!");
+            window.location.href = "index.html";
+        }
+
+        document.getElementById("bid").textContent = booking.id;
+        document.getElementById("bname").textContent = booking.name;
+        document.getElementById("bphone").textContent = booking.phone;
+        document.getElementById("bguests").textContent = booking.guests;
+        document.getElementById("bdate").textContent = booking.date;
+        document.getElementById("btime").textContent = booking.time;
+        document.getElementById("btable").textContent = booking.tableType;
+
+        function goBack() {
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
